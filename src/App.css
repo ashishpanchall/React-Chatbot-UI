@@ -1,0 +1,48 @@
+.container {
+  width: 400px;
+  margin: 50px auto;
+  text-align: center;
+  font-family: Arial;
+}
+
+.chatBox {
+  height: 300px;
+  border: 1px solid #ccc;
+  overflow-y: scroll;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.message {
+  padding: 8px;
+  border-radius: 10px;
+  margin: 5px;
+  max-width: 70%;
+}
+
+.you {
+  align-self: flex-end;
+  background-color: #4caf50;
+  color: white;
+}
+
+.bot {
+  align-self: flex-start;
+  background-color: #ccc;
+}
+
+.inputBox {
+  display: flex;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+}
+
+button {
+  padding: 10px;
+  cursor: pointer;
+}
